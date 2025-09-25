@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Developer</title>
+  <link rel="stylesheet" href="/css/style_js.css">
+
+</head>
+
+<body>
+  <div class="text">
+    <h2>Java Script</h2>
+    <p>
+      <strong>JavaScript</strong> is a powerful, lightweight, and widely used programming language mainly for
+      <strong>web development.</strong> While HTML structures a webpage and CSS styles it, JavaScript adds
+      <strong>interactivity and dynamic behavior.</strong>It is an <strong>interpreted, cross-platform, event-driven,
+        and object-oriented</strong> language that runs directly in browsers and also on servers using
+      <strong>Node.js.</strong> JavaScript supports both <strong>frontend and backend</strong> development, making it
+      extremely versatile. Common uses include <strong>form validation, animations, DOM manipulation, real-time updates,
+        and API handling.</strong> With frameworks like <strong>React, Angular, and Vue,</strong> JavaScript powers
+      modern web apps. It truly is the <strong>language of the web.</strong>
+    </p>
+
+    <div>
+      <h2>Features of Java Script:</h2>
+      <ul>
+        <h4>Lightweight & Interpreted</h4>
+        <ul>
+          <li>
+            No need for compilation, browsers can run JS directly.
+          </li>
+          <li>
+            Makes development and testing fast.
+          </li>
+        </ul>
+        <h4>Cross-Platform</h4>
+        <ul>
+          <li>
+            Runs on all major browsers (Chrome, Firefox, Safari, Edge).
+          </li>
+          <li>
+            Same code works across Windows, macOS, Linux, and mobile devices.
+          </li>
+        </ul>
+        <h4>Client-Side Execution</h4>
+        <ul>
+          <li>
+            Runs directly inside the browser.
+          </li>
+          <li>
+            Reduces server load (e.g., form validation happens instantly without sending data to the server).
+          </li>
+        </ul>
+        <h4>Event-Driven Programming</h4>
+        <ul>
+          <li>
+            Can respond to user actions (click, hover, keypress, scroll).
+          </li>
+          <li>
+            Example: Opening dropdowns, sliders, or validating inputs.
+          </li>
+        </ul>
+        <h4>Object-Oriented</h4>
+        <ul>
+          <li>
+            Everything in JS is an object (Arrays, Functions, Dates, etc.).
+          </li>
+          <li>
+            Supports OOP concepts (inheritance, polymorphism, encapsulation).
+          </li>
+        </ul>
+        <h4>Dynamic Typing</h4>
+        <ul>
+          <li>
+            No need to declare variable types (var x = 10; x = "hello"; is valid).
+          </li>
+          <li>
+            Flexible, but requires careful handling.
+          </li>
+        </ul>
+        <h4>Prototype-Based Inheritance</h4>
+        <ul>
+          <li>
+            Instead of classes (like Java or C++), JS uses prototypes to share properties/methods.
+          </li>
+        </ul>
+        <h4>First-Class Functions</h4>
+        <ul>
+          <li>
+            Functions can be assigned to variables, passed as arguments, or returned from other functions.
+          </li>
+          <li>
+            This enables functional programming features.
+          </li>
+        </ul>
+        <h4>Asynchronous & Single-Threaded</h4>
+        <ul>
+          <li>
+            Uses an event loop with callbacks, promises, and async/await.
+          </li>
+          <li>
+            Helps handle tasks like fetching data from a server without blocking the UI.
+          </li>
+        </ul>
+        <h4>DOM Manipulation</h4>
+        <ul>
+          <li>
+            Can dynamically update HTML & CSS.
+          </li>
+          <li>
+            Example: Change text, add/remove elements, or apply styles.
+          </li>
+        </ul>
+        <h4>Rich Built-in Functions & APIs</h4>
+        <ul>
+          <li>
+            Math, Date, JSON, Fetch API, Local Storage, Geolocation, Canvas for graphics, etc.
+          </li>
+        </ul>
+        <h4>Huge Ecosystem</h4>
+        <ul>
+          <li>
+            Libraries (jQuery, Lodash, D3.js)
+          </li>
+          <li>
+            Frameworks (React, Angular, Vue, Node.js for backend)
+          </li>
+          <li>
+            Package manager (npm – world’s largest software registry).
+          </li>
+        </ul>
+      </ul>
+    </div>
+    <div>
+      <h2>Use of Java Script</h2>
+
+      <ul class="ul">
+        <li>Inline JavaScript</li>
+        <li>Internal JavaScript (inside &lt;script&gt; tag)</li>
+        <li>External JavaScript (separate .js file)</li>
+      </ul>
+      <div class="jstype">
+        <h2>Ways to Add JS & Example of Code</h2>
+        <!--Inline JS-->
+        <h3>Inline JavaScript</h3>
+        <pre class="code-text">
+                   &lt;button onclick="alert('Hello!')"&gt;Click Me&lt;/button&gt;
+                </pre>
+        <!--Internal JS-->
+        <h3>Internal JavaScript (inside &lt;script&gt; tag)</h3>
+        <pre class="code-text">
+                  &lt;script&gt;
+                    function changeText() {
+                      document.getElementById("title").innerHTML = "JavaScript Works!";
+                    }
+                  &lt;/script&gt;
+                </pre>
+        <!--External JS-->
+        <h3>External JavaScript (separate .js file)</h3>
+        <pre class="code-text">
+                    HTML
+                    (Link your JavaScript file in your head tag)
+
+                    &lt;script src="script.js"&gt;&lt;/script&gt;
+
+                        
+                   JavaScript
+                    (Working on external sheet)
+                    
+                    alert("This is external JavaScript!");
+        </pre>
+        <h3>External JavaScript (separate .js file)</h3>
+        <div class="table">
+            <h2>Difference Between VAR , LET and CONST in JavaScript</h2>
+            <table class="table" border="1">
+                <colgroup>
+                    <col style="background-color:#333">
+                </colgroup>
+
+                <tr>
+                    <th scope="col">Feature</th>
+                    <th scope="col" style="background-color: #333;">VAR (old way) </th>
+                    <th scope="col" style="background-color: #333;">LET (modern) </th>
+                    <th scope="col" style="background-color: #333;">CONST (modern) </th>
+                </tr>
+                <tr>
+                    <th scope="col">Scope</th>
+                    <td>Function-scoped</td>
+                    <td>Block-scoped { }</td>
+                    <td>Block-scoped { }</td>
+                </tr>
+                <tr>
+                    <th scope="col">Redeclaration</th>
+                    <td>Allowed</td>
+                    <td>Not Allowed</td>
+                    <td>Not Allowed</td>
+                </tr>
+                <tr>
+                    <th scope="col">Reassignment</th>
+                    <td>Allowed</td>
+                    <td>Allowed</td>
+                    <td>Not Allowed</td>
+                </tr>
+                <tr>
+                    <th scope="col">Hoisting</th>
+                    <td>Hoisted but undefined </td>
+                    <td>Hoisted but in Temporal Dead Zone (TDZ) </td>
+                    <td>Hoisted but in TDZ </td>
+                </tr>
+                <tr>
+                    <th scope="col">Use today?</th>
+                    <td>Avoid (old JS)</td>
+                    <td>Use for variables that change</td>
+                    <td>Use for fixed values</td>
+                </tr>
+
+            </table>
+        </div>
+      </div>
+
+    </div>
+
+
+  </div>
+
+</body>
+
+</html>

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HTML Tags - Quick Reference</title>
+    
+    <style>
+        :root {
+            --bg: #0b0b0b;
+            --card: #141414;
+            --muted: #9aa0a6;
+            --text: #e8eaed;
+            --accent: #7c5cff;
+            --border: #2a2a2a;
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html,
+        body {
+            height: 100%
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 24px
+        }
+
+        header {
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 18px
+        }
+
+        h1 {
+            font-size: clamp(24px, 3vw, 36px);
+            margin: 0
+        }
+
+        .sub {
+            color: var(--muted);
+            font-size: 14px
+        }
+
+        .tools {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            width: 100%;
+            flex-wrap: wrap
+        }
+
+        .search {
+            flex: 1;
+            min-width: 240px;
+        }
+
+        input[type="search"] {
+            width: 100%;
+            padding: 12px 14px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            background: var(--card);
+            color: var(--text);
+            outline: none;
+            font-size: 14px;
+        }
+
+        .badge {
+            padding: 8px 12px;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            background: var(--card);
+            font-size: 12px;
+            color: var(--muted)
+        }
+
+        .table-wrap {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            overflow: hidden
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse
+        }
+
+        thead th {
+            position: sticky;
+            top: 0;
+            background: linear-gradient(#191919, #141414);
+            color: #fff;
+            text-align: left;
+            font-weight: 600;
+            font-size: 14px;
+            padding: 14px
+        }
+
+        tbody td {
+            padding: 14px;
+            border-top: 1px solid var(--border);
+            vertical-align: top
+        }
+
+        code.tag {
+            background: #1f1f1f;
+            border: 1px solid #2b2b2b;
+            padding: 4px 8px;
+            border-radius: 8px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 13px;
+        }
+
+        .footer {
+            margin-top: 18px;
+            color: var(--muted);
+            font-size: 12px;
+            text-align: center
+        }
+
+        .highlight {
+            background: linear-gradient(90deg, rgba(124, 92, 255, .25), rgba(124, 92, 255, .05));
+            border-bottom: 1px dashed rgba(124, 92, 255, .6)
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div>
+                <h1>HTML Tags - Quick Reference</h1>
+                <div class="sub">Type in the search box to filter tags. Copy & paste anywhere.</div>
+            </div>
+            <div class="tools">
+                <div class="search">
+                    <input id="q" type="search" placeholder="Search tags or descriptions… (e.g. table, image, link)"
+                        autocomplete="off" autofocus/>
+                </div>
+                <div class="badge" id="count">0 of 0 shown</div>
+            </div>
+        </header>
+
+        <div class="table-wrap">
+            <table aria-label="HTML tag reference">
+                <thead>
+                    <tr>
+                        <th style="width:28%">Tag</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody id="rows">
+                    <!-- Rows injected by JS below for easier filtering/maintenance -->
+                </tbody>
+            </table>
+        </div>
+
+        <p class="footer">Tip: <span class="highlight">Self-closing</span> tags like <code
+                class="tag">&lt;img&gt;</code>, <code class="tag">&lt;br&gt;</code>, and <code
+                class="tag">&lt;meta&gt;</code> do not need a closing tag.</p>
+    </div>
+
+    <script>
+        const data = [
+            { tag: '<!DOCTYPE html>', desc: 'Defines the document type as HTML5.' },
+            { tag: '<html>', desc: 'Root element of an HTML document.' },
+            { tag: '<head>', desc: 'Holds meta information, title, styles and scripts.' },
+            { tag: '<title>', desc: 'Sets the page title shown in the browser tab.' },
+            { tag: '<body>', desc: 'Contains all visible page content.' },
+            { tag: '<h1>…<h6>', desc: 'Headings from largest (h1) to smallest (h6).' },
+            { tag: '<p>', desc: 'Paragraph of text.' },
+            { tag: '<a>', desc: 'Creates a hyperlink to another page or location.' },
+            { tag: '<img>', desc: 'Embeds an image (self-closing).' },
+            { tag: '<br>', desc: 'Line break (self-closing).' },
+            { tag: '<hr>', desc: 'Horizontal rule (self-closing).' },
+            { tag: '<ul>', desc: 'Unordered (bulleted) list.' },
+            { tag: '<ol>', desc: 'Ordered (numbered) list.' },
+            { tag: '<li>', desc: 'List item used inside &lt;ul&gt; or &lt;ol&gt.' },
+            { tag: '<div>', desc: 'Generic block-level container.' },
+            { tag: '<span>', desc: 'Generic inline container.' },
+            { tag: '<table>', desc: 'Table container.' },
+            { tag: '<tr>', desc: 'Table row.' },
+            { tag: '<td>', desc: 'Table cell (data).' },
+            { tag: '<th>', desc: 'Table header cell.' },
+            { tag: '<thead>', desc: 'Table header section.' },
+            { tag: '<tbody>', desc: 'Table body section.' },
+            { tag: '<tfoot>', desc: 'Table footer section.' },
+            { tag: '<form>', desc: 'Form container for user input.' },
+            { tag: '<input>', desc: 'Form control for text, email, password, etc. (self-closing).' },
+            { tag: '<button>', desc: 'Clickable button.' },
+            { tag: '<label>', desc: 'Caption for a form control; improves accessibility.' },
+            { tag: '<textarea>', desc: 'Multi-line text input field.' },
+            { tag: '<select>', desc: 'Dropdown control.' },
+            { tag: '<option>', desc: 'Option inside a <select>.' },
+            { tag: '<fieldset>', desc: 'Groups related form controls.' },
+            { tag: '<legend>', desc: 'Caption for a &lt;fieldset&gt;.' },
+            { tag: '<iframe>', desc: 'Embeds another webpage within the current page.' },
+            { tag: '<video>', desc: 'Embeds a video player.' },
+            { tag: '<audio>', desc: 'Embeds an audio player.' },
+            { tag: '<source>', desc: 'Specifies media source for <audio>/<video> (self-closing).' },
+            { tag: '<track>', desc: 'Text tracks (subtitles) for media (self-closing).' },
+            { tag: '<script>', desc: 'Embeds or links JavaScript code.' },
+            { tag: '<link>', desc: 'Links external resources like CSS (self-closing).' },
+            { tag: '<meta>', desc: 'Metadata such as charset, viewport, SEO (self-closing).' },
+            { tag: '<style>', desc: 'Embeds CSS styles in the document.' },
+            { tag: '<header>', desc: 'Introductory content or site header.' },
+            { tag: '<nav>', desc: 'Section of navigation links.' },
+            { tag: '<main>', desc: 'Main content of the document.' },
+            { tag: '<section>', desc: 'Thematic grouping of content.' },
+            { tag: '<article>', desc: 'Self-contained composition (e.g., blog post).' },
+            { tag: '<aside>', desc: 'Content indirectly related to the main content (sidebar).' },
+            { tag: '<footer>', desc: 'Footer for a section or page.' },
+            { tag: '<figure>', desc: 'Self-contained content (illustrations, code snippets).' },
+            { tag: '<figcaption>', desc: 'Caption for a <figure>.' },
+            { tag: '<picture>', desc: 'Responsive image container.' },
+            { tag: '<source>', desc: 'Image/media source inside <picture>/<audio>/<video> (self-closing).' },
+            { tag: '<canvas>', desc: 'Drawable region for graphics via JavaScript.' },
+            { tag: '<svg>', desc: 'Vector graphics container.' },
+            { tag: '<em>', desc: 'Emphasized text (typically italics).' },
+            { tag: '<strong>', desc: 'Strong importance (typically bold).' },
+            { tag: '<small>', desc: 'Smaller, side comments.' },
+            { tag: '<mark>', desc: 'Highlighted text.' },
+            { tag: '<abbr>', desc: 'Abbreviation with optional title for expansion.' },
+            { tag: '<code>', desc: 'Inline code fragment.' },
+            { tag: '<pre>', desc: 'Preformatted text; preserves whitespace.' },
+            { tag: '<kbd>', desc: 'User input (keyboard) representation.' },
+            { tag: '<samp>', desc: 'Sample output from a program.' }
+        ];
+
+        const rows = document.getElementById('rows');
+        const count = document.getElementById('count');
+        const q = document.getElementById('q');
+
+        const render = (items) => {
+            rows.innerHTML = items.map(({ tag, desc }) => `
+        <tr>
+          <td><code class="tag">${tag.replace(/</g, '&lt;').replace(/>/g, '&gt;')}</code></td>
+          <td>${desc}</td>
+        </tr>
+      `).join('');
+            count.textContent = `${items.length} of ${data.length} shown`;
+        };
+
+        const filter = () => {
+            const term = q.value.trim().toLowerCase();
+            if (!term) return render(data);
+            const filtered = data.filter(({ tag, desc }) =>
+                tag.toLowerCase().includes(term) || desc.toLowerCase().includes(term)
+            );
+            render(filtered);
+        };
+
+        q.addEventListener('input', filter);
+        render(data);
+    </script>
+</body>
+
+</html>

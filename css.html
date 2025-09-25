@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Developer</title>
+    <link rel="stylesheet" href="/css/style_css.css">
+
+</head>
+
+<body>
+    <div class="text">
+        <h2>CSS</h2>
+        <p>
+            CSS <strong>Cascading Style Sheets</strong> is used to style webpages, controlling colors, fonts, layouts,
+            spacing, and animations.<!-- CSS controls the presentation of HTML elements, making websites attractive, organized, and user-friendly with simple styling rules.
+            Using CSS, developers design layouts, add animations, adjust spacing, and create visually engaging, professional-looking websites easily.
+        -->
+        </p>
+
+        <div>
+            <h2>Features of CSS:</h2>
+            <ul class="ul">
+                <li>Separation of content and design → HTML for structure, CSS for styling.</li>
+                <li>Reusable styles → Write once, use on multiple pages/elements.</li>
+                <li>Saves time → External CSS file can style hundreds of pages at once.</li>
+                <li>Consistency → Ensures a uniform look across the whole website.</li>
+                <li>Better page loading → Cleaner code, smaller file size, faster performance.</li>
+                <li>Responsive design → Websites adjust to mobiles, tablets, and desktops easily.</li>
+                <li>Multiple style options → Inline, internal, and external CSS.</li>
+                <li>Rich styling → Colors, fonts, backgrounds, spacing, and borders.</li>
+                <li>Advanced layouts → Flexbox, Grid, and positioning for modern designs.</li>
+                <li>Animations & effects → Transitions, hover effects, and keyframe animations.</li>
+            </ul>
+        </div>
+        <div>
+            <h2>Types of CSS</h2>
+
+            <ul class="ul">
+                <li>Inline CSS (inside a tag)</li>
+                <li>Internal CSS (inside &lt;style&gt; in &lt;head&gt;)</li>
+                <li>External CSS (separate .css file)</li>
+            </ul>
+            <div class="csstype">
+                <h2>Ways to Add CSS & Example of Code</h2>
+                <!--Inline CSS-->
+                <h4>Inline CSS (inside a tag)</h4>
+                <pre class="code-text">
+                    &lt;p&gt;
+                        &lt;h1 style="color: red;"&gt;&lt;Hello World&lt;/h1&gt;
+                    &lt;/p&gt;
+                </pre>
+                <!--Internal CSS-->
+                <h4>Internal CSS (inside &lt;style&gt; in &lt;head&gt;)</h4>
+                <pre class="code-text">
+                    &lt;style&gt;
+
+                    h1 {
+                    color: blue;
+                    text-align: center;
+                    }
+
+                    &lt;/style&gt;
+                </pre>
+                <!--External CSS-->
+                <h4>External CSS (separate .css file)</h4>
+                <pre class="code-text">
+                    HTML
+                    (Link your css file in your head tag)
+                            
+                        &lt;link rel="stylesheet" href="style.css"&gt;
+                        
+                    css
+                    (Working on external sheet)
+                    
+                        h1 {
+                        olor: green;
+                        font-size: 40px;
+                        }
+                </pre>
+
+            </div>
+
+        </div>
+        <div>
+            <h2>Common CSS Properties (with explanation)</h2>
+
+            <ul class="ul">
+                <li>color → Changes text color.</li>
+                <li>background-color → Changes background color.</li>
+                <li>font-size → Controls text size.</li>
+                <li>font-family → Sets font style.</li>
+                <li>text-align → Aligns text (left, right, center).</li>
+                <li>margin → Space outside an element.</li>
+                <li>padding → Space inside an element.</li>
+                <li>border → Adds a border.</li>
+                <li>width / height → Sets element size.</li>
+                <li>display → Defines layout behavior (block, inline, flex, grid).</li>
+            </ul>
+        </div>
+
+        <div>
+            <h2>Difference Between ID and CLASS in CSS</h2>
+            <table class="table" border="1">
+                <colgroup>
+                    <col style="background-color:#333">
+                </colgroup>
+
+                <tr>
+                    <th scope="col">Feature</th>
+                    <th scope="col" style="background-color: #333;">Id</th>
+                    <th scope="col" style="background-color: #333;">Class</th>
+                </tr>
+                <tr>
+                    <th scope="col">Syntax in CSS</th>
+                    <td>#idName { ... }</td>
+                    <td>.className { ... }</td>
+                </tr>
+                <tr>
+                    <th scope="col">Priority</th>
+                    <td>Higher priority than class</td>
+                    <td>Lower priority than id</td>
+                </tr>
+                <tr>
+                    <th scope="col">Use case</th>
+                    <td>When you need to style a single special element</td>
+                    <td>When you need to style a group of elements</td>
+                </tr>
+
+            </table>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
